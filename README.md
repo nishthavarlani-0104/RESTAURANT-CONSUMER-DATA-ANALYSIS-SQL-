@@ -15,6 +15,9 @@ This project involves setting up a normalized relational database (`MY_PROJECT`)
 
 ## 🗄️ Database Schema & Data Cleaning
 
+### 📊 Entity Relationship Diagram (ERD)
+![Database ERD](./ERD.png)
+
 ### Tables
 1. **`consumers`**: Demographics and lifestyle attributes (Age, City, Occupation, Budget, Smoker, Drink Level, Transportation, Marital Status).
 2. **`consumer_preferences`**: Preferred cuisines mapped to each consumer.
